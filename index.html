@@ -2,64 +2,126 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
+    <title>FlowerBloom | Fresh Flower Delivery Service</title>
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="fontawesome/css/all.min.css">
+    <!-- Site styles -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- Navigation bar -->
+    <!-- Main navigation -->
     <nav>
         <ul>
+            <li><a href="index.html">Home</a></li>
             <li><a href="flowerbloom_return_policy.html">Return Policy</a></li>
             <li><a href="flowerbloom_privacy_policy.html">Privacy Policy</a></li>
-            <li><a href="flowerbloom_terms_conditions.html">Terms & Conditions</a></li>
+            <li><a href="flowerbloom_terms_conditions.html">Terms &amp; Conditions</a></li>
         </ul>
     </nav>
+
+    <!-- Hero section -->
     <header class="hero">
-        <img src="img/header.png" alt="Hero image" class="hero-img">
-        <div class="hero-text">
-            <h1>Hello, We are Flowerbloom</h1>
-            <!-- <p>Welcome to my portfolio. I build web and mobile applications with a focus on design and usability.</p>
-            <a href="Nipuna_Udayantha_Resume.pdf" class="btn">Download Resume</a> -->
+        <!-- The hero background image is applied via CSS (see .hero in style.css). -->
+        <div class="hero-content animate">
+            <h1>Bringing Blossoms to Your Doorstep</h1>
+            <p>Beautiful, fresh flowers handcrafted and delivered with love in Kandy and beyond.</p>
+            <a href="#categories" class="btn-primary">Browse Bouquets</a>
         </div>
     </header>
 
-    <main class="container">
-        <!-- <section id="about">
-            <h2>About Me</h2>
-            <p>I am a passionate developer who enjoys creating projects that bring ideas to life. This is a simple portfolio template you can use and build upon.</p>
-        </section> -->
+    <main>
+        <!-- Features section -->
+        <section class="container animate">
+            <h2 class="section-title">Why Choose FlowerBloom?</h2>
+            <div class="features">
+                <div class="feature">
+                    <i class="fas fa-seedling"></i>
+                    <h3>Freshness Guaranteed</h3>
+                    <p>We source flowers daily from local growers to ensure every arrangement is vibrant and long‑lasting.</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-truck"></i>
+                    <h3>Prompt Delivery</h3>
+                    <p>Our couriers deliver your bouquets on time, every time – right to your doorstep or event.</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-gift"></i>
+                    <h3>Unique Arrangements</h3>
+                    <p>From classic roses to exotic blooms, we craft designs that fit every occasion and style.</p>
+                </div>
+            </div>
+        </section>
 
-        <!-- <section id="projects">
-            <h2>Projects</h2>
-            <div id="project-container" class="project-container">
-                <div class="mix web">
-                    <h3>Project One</h3>
-                    <p>A description of the first project. Use this section to showcase your work.</p>
+        <!-- Collections section -->
+        <section id="categories" class="container animate">
+            <h2 class="section-title">Our Collections</h2>
+            <div class="categories">
+                <div class="category-card">
+                    <img src="img/bouquet2.jpg" alt="Mixed bouquet">
+                    <div class="card-content">
+                        <h4>Mixed Bouquets</h4>
+                        <p>Vibrant mixes of seasonal blooms to brighten anyone’s day.</p>
+                    </div>
                 </div>
-                <div class="mix mobile">
-                    <h3>Project Two</h3>
-                    <p>A description of the second project. Use this section to showcase your work.</p>
+                <div class="category-card">
+                    <img src="img/bouquet2.jpg" alt="Roses bouquet">
+                    <div class="card-content">
+                        <h4>Romantic Roses</h4>
+                        <p>Classic red, pink and white roses to express love and admiration.</p>
+                    </div>
                 </div>
-                <div class="mix design">
-                    <h3>Project Three</h3>
-                    <p>A description of the third project. Use this section to showcase your work.</p>
+                <div class="category-card">
+                    <img src="img/bouquet2.jpg" alt="Seasonal specials">
+                    <div class="card-content">
+                        <h4>Seasonal Specials</h4>
+                        <p>Limited‑edition designs celebrating festivals and seasons.</p>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <img src="img/bouquet2.jpg" alt="Custom arrangements">
+                    <div class="card-content">
+                        <h4>Custom Designs</h4>
+                        <p>Tell us your vision and we’ll craft a bouquet just for you.</p>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <img src="img/bouquet2.jpg" alt="Custom arrangements">
+                    <div class="card-content">
+                        <h4>Custom Designs</h4>
+                        <p>Tell us your vision and we’ll craft a bouquet just for you.</p>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <img src="img/bouquet2.jpg" alt="Custom arrangements">
+                    <div class="card-content">
+                        <h4>Custom Designs</h4>
+                        <p>Tell us your vision and we’ll craft a bouquet just for you.</p>
+                    </div>
                 </div>
             </div>
-            <div class="filters">
-                <button class="filter-btn" data-filter="all">All</button>
-                <button class="filter-btn" data-filter=".web">Web</button>
-                <button class="filter-btn" data-filter=".mobile">Mobile</button>
-                <button class="filter-btn" data-filter=".design">Design</button>
-            </div>
-        </section> -->
+        </section>
+
+        <!-- About section -->
+        <section class="about container animate">
+            <h2 class="section-title">About Us</h2>
+            <p>Based in the heart of Kandy, FlowerBloom is a family‑run studio passionate about bringing joy through flowers. Our designers have decades of experience in floristry and an eye for detail. Whether it’s a grand wedding or a simple thank‑you, we believe every bouquet should tell a story.</p>
+        </section>
+
+        <!-- Contact section -->
+        <section class="contact container animate">
+            <h2 class="section-title">Get in Touch</h2>
+            <p>Have a question or special request? We’d love to hear from you.</p>
+            <p>Email us at <a href="mailto:support@flowerbloom.co">support@flowerbloom.co</a> or call <strong>+94 70 440 9302</strong>.</p>
+            <a href="mailto:support@flowerbloom.co" class="btn-primary">Contact Us</a>
+        </section>
     </main>
 
     <footer>
-        <p>&copy; 2025 Flowerbloom. All rights reserved.</p>
+        <p>&copy; 2025 FlowerBloom. All rights reserved.</p>
     </footer>
 
+    <!-- Scripts -->
     <script src="mixitup.min.js"></script>
     <script src="script.js"></script>
 </body>
